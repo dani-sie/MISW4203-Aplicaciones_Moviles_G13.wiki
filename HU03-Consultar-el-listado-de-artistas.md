@@ -1,5 +1,3 @@
-# 🧩 HU03 – Consultar el listado de artistas
-
 **ID:** HU03  
 **Nombre:** Consultar el listado de artistas  
 **Sprint:** [Sprint 2 – Módulo de artistas y coleccionistas](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/milestone/2)  
