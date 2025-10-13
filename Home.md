@@ -107,7 +107,7 @@ está publicado en **GitHub Pages**, permitiendo navegar por las pantallas y flu
 ---
 
 ## 🌐 Acceso general
-<img width="1920" height="1210" alt="image" src="https://github.com/user-attachments/assets/914657f3-250f-4c4c-8a34-573fd29cae2e" />
+<img width="1196" height="861" alt="image" src="https://github.com/user-attachments/assets/91834ad8-5b6e-411e-9ca7-97a4746feec1" />
 
 👉 **[Abrir prototipo completo en GitHub Pages](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/)**
 
