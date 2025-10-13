@@ -44,11 +44,11 @@ Cada elemento permitirá acceder al detalle del álbum (HU02).
 
 | ID | Tarea | Descripción | Responsable | Estado | Issue |
 |----|--------|--------------|--------------|---------|--------|
-| UI01 | Diseño UI en Figma | Crear wireframe navegable de la vista “Catálogo de álbumes”. | [Cristian Rubio](https://github.com/cristianrubioa) | 🟡 Pendiente | [Issue #1](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/1) |
-| UI02 | Implementar vista XML | Desarrollar layout responsivo con `RecyclerView` y `CardView`. | [Camilo Rojas](https://github.com/CamiloRojas-96) | 🟡 Pendiente | [Issue #2](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/2) |
-| API01 | Integrar API `GET /albums` | Conectar la vista con el servicio REST y parsear la respuesta JSON. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | [Issue #3](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/3) |
-| TEST01 | Pruebas funcionales | Validar carga, scroll y navegación al detalle. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | [Issue #4](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/4) |
-| DOC01 | Documentación técnica | Describir endpoints, dependencias y decisiones de diseño en la Wiki. | [Daniel Sierra](https://github.com/dani-sie) | 🟡 Pendiente | [Issue #5](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/5) |
+| UI01 | Diseño UI en Figma | Crear wireframe navegable de la vista “Catálogo de álbumes”. | [Cristian Rubio](https://github.com/cristianrubioa) | 🟡 Pendiente | [Issue #1](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/100) |
+| UI02 | Implementar vista XML | Desarrollar layout responsivo con `RecyclerView` y `CardView`. | [Camilo Rojas](https://github.com/CamiloRojas-96) | 🟡 Pendiente | [Issue #2](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/101) |
+| API01 | Integrar API `GET /albums` | Conectar la vista con el servicio REST y parsear la respuesta JSON. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | [Issue #3](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/102) |
+| TEST01 | Pruebas funcionales | Validar carga, scroll y navegación al detalle. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | [Issue #4](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/103) |
+| DOC01 | Documentación técnica | Describir endpoints, dependencias y decisiones de diseño en la Wiki. | [Daniel Sierra](https://github.com/dani-sie) | 🟡 Pendiente | [Issue #5](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/104) |
 
 ---
 
