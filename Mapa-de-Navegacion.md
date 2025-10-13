@@ -1,13 +1,23 @@
+# 🗺️ Mapa de Navegación de Historias de Usuario
+
+El siguiente diagrama representa la relación entre las **15 Historias de Usuario (HU01–HU15)** 
+que componen el MVP de la aplicación móvil.  
+
+Se muestran dos grandes grupos de interacción:
+- **Navegación pública (azul):** Acciones disponibles para cualquier visitante.
+- **Gestión / Backoffice (violeta):** Funciones exclusivas del coleccionista o administrador.
+
+---
+
+```mermaid
 flowchart TD
-  %% Clases de estilo
+  %% Estilos de los nodos
   classDef start fill:#FFF9C4,stroke:#FDD835,color:#4E342E
   classDef pub   fill:#E3F2FD,stroke:#90CAF9,color:#0D47A1
   classDef adm   fill:#F3E5F5,stroke:#BA68C8,color:#4A148C
 
-  %% Inicio / Entradas principales
   START([Inicio / App]):::start
 
-  %% Nodos (HUs)
   HU01[HU01 · Catálogo de álbumes]:::pub
   HU02[HU02 · Detalle de álbum]:::pub
   HU03[HU03 · Listado de artistas]:::pub
@@ -24,38 +34,35 @@ flowchart TD
   HU14[HU14 · Agregar premio a artista]:::adm
   HU15[HU15 · Agregar álbum a artista]:::adm
 
-  %% Agrupaciones
+  %% Navegación pública
   subgraph Publico["Navegación pública"]
     HU01 -->|ver detalle| HU02
     HU03 -->|ver detalle| HU04
     HU05 -->|ver perfil| HU06
-
     HU02 -->|comentar| HU09
     HU04 -->|favoritos| HU10
   end
 
+  %% Backoffice / gestión
   subgraph Gestion["Gestión / Backoffice"]
     HU01 -->|CTA crear álbum| HU07
     START --> HU07
     HU02 -->|gestionar tracks| HU08
-
     HU06 -->|añadir a mi colección| HU11
     HU04 -->|agregar músicos| HU12
-
     START --> HU13
     HU04 -->|asignar premio| HU14
     HU14 -->|si falta premio →| HU13
-
     HU04 -->|asociar álbum existente| HU15
     HU02 -->|asociar a artista| HU15
   end
 
-  %% Entradas desde Inicio
+  %% Inicio
   START --> HU01
   START --> HU03
   START --> HU05
 
-  %% Retornos típicos (navegación atrás)
+  %% Retornos
   HU09 -->|volver| HU02
   HU10 -->|volver| HU04
   HU08 -->|volver| HU02
