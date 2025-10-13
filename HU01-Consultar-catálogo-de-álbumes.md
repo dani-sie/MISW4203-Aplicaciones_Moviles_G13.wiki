@@ -1,5 +1,3 @@
-# 🧩 HU01 – Consultar catálogo de álbumes
-
 **ID:** HU01  
 **Nombre:** Consultar catálogo de álbumes  
 **Sprint:** [Sprint 1 – Catálogo base y vista detalle](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/milestone/1)  
