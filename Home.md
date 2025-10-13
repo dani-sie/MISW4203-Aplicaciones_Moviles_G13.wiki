@@ -82,7 +82,7 @@ Cada HU contiene las tareas técnicas (*issues*) que serán implementadas a lo l
 
 ---
 
-### 🧩 HU01 – Listar Álbumes
+### 🧩 HU01 – Consultar catálogo de álbumes
 
 **Descripción:**  
 Como usuario quiero ver el listado de álbumes para explorar la colección disponible en la aplicación móvil.
