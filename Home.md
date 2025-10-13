@@ -79,3 +79,80 @@ Cada HU contiene las tareas técnicas (*issues*) que serán implementadas a lo l
 | HU13 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas | Sprint 3 | [Ver detalle HU13](#hu13--crear-premios) |
 | HU14 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | Sprint 3 | [Ver detalle HU14](#hu14--agregar-un-premio-a-un-artista) |
 | HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | Sprint 3 | [Ver detalle HU15](#hu15--agregar-un-álbum-a-un-artista) |
+
+### 🧩 HU01 – Consultar catálogo de álbumes
+
+**Descripción:**  
+Como **usuario visitante**, quiero **navegar el catálogo de los álbumes** disponibles en la aplicación móvil para **explorar y seleccionar los que más me interesen**.
+
+---
+
+#### 🎯 Objetivo funcional
+Permitir que el usuario vea un listado general de álbumes en la pantalla principal de la app, mostrando información básica (imagen de portada, nombre, artista y año).  
+Desde esta vista, el usuario podrá acceder al detalle de un álbum específico.
+
+---
+
+#### 📋 Criterios de aceptación
+
+1. La app muestra una lista de álbumes disponibles obtenida desde el backend.
+2. Cada tarjeta de álbum incluye:
+   - Imagen de portada  
+   - Nombre del álbum  
+   - Artista principal  
+   - Año de lanzamiento
+3. La lista es desplazable y carga correctamente los elementos sin errores visuales.
+4. Al hacer clic sobre un álbum, el usuario es redirigido a la vista de **detalle del álbum (HU02)**.
+5. Si no hay conexión a internet o datos disponibles, la app muestra un mensaje informativo.
+
+---
+
+#### 🧱 Milestone y tablero
+
+- **Sprint objetivo:** [Sprint 1 – Base de la App](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/milestone/1)  
+- **Tablero del proyecto:** [Vinilos Mobile Board](https://github.com/users/dani-sie/projects/3)
+
+---
+
+#### 🧩 Issues asociados
+
+| ID | Tarea | Descripción | Responsable | Estado | Etiquetas |
+|----|--------|--------------|--------------|----------|------------|
+| HU01-1 | Diseñar UI de la pantalla de álbumes | Crear el wireframe y diseño visual de la pantalla principal (Material Design). | [@CamiloRojas-96](https://github.com/CamiloRojas-96) | 🟡 Diseño | `UX/UI`, `mobile`, `HU01` |
+| HU01-2 | Implementar RecyclerView | Implementar un RecyclerView para mostrar la lista de álbumes con Adapter y ViewHolder. | [@dfcruza](https://github.com/dfcruza) | 🔵 En progreso | `frontend`, `android`, `HU01` |
+| HU01-3 | Conectar con backend (GET /albums) | Consumir el endpoint del backend usando Retrofit para cargar los álbumes. | [@cristianrubioa](https://github.com/cristianrubioa) | 🟢 Planificada | `backend`, `API`, `HU01` |
+| HU01-4 | Integrar datos en la UI | Mostrar en la lista los datos reales obtenidos del backend. | [@sanmofe](https://github.com/sanmofe) | 🟣 Integración | `integration`, `testing`, `HU01` |
+| HU01-5 | Pruebas funcionales y de interfaz | Validar el funcionamiento de la lista, desplazamiento y navegación al detalle del álbum. | [@dani-sie](https://github.com/dani-sie) | 🔘 Pruebas | `QA`, `testing`, `HU01` |
+| HU01-6 | Documentar HU01 en Wiki | Registrar tareas, capturas y resultado final de HU01 en la Wiki del repositorio. | [@CamiloRojas-96](https://github.com/CamiloRojas-96) | ⚪ Pendiente | `documentation`, `HU01` |
+
+---
+
+#### 🧠 Consideraciones técnicas
+
+- **Lenguaje:** Kotlin (Android Studio)
+- **Vista:** Activity o Fragment con RecyclerView y ViewModel
+- **Gestión de datos:** Retrofit + LiveData / ViewModel
+- **Diseño visual:** Basado en Material Design 3
+- **Datos iniciales:** Se usarán mocks en JSON mientras se valida la integración del backend (BackVynils)
+
+---
+
+#### 🧾 Dependencias y relaciones
+
+- Depende de la HU02 (**Ver detalle de álbum**) para la navegación a la vista de detalle.
+- Utiliza datos del backend implementado en [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils).
+
+---
+
+#### 📸 Evidencias esperadas
+
+- Captura de pantalla del wireframe en Figma.  
+- Video corto o GIF mostrando el scroll del listado de álbumes en la app.  
+- Registro de pruebas exitosas en el tablero de QA.
+
+---
+
+📅 **Entrega esperada:** Semana 4 (cierre de Sprint 1)  
+👥 **Equipo asignado:**  
+[@CamiloRojas-96](https://github.com/CamiloRojas-96) · [@cristianrubioa](https://github.com/cristianrubioa) · [@dfcruza](https://github.com/dfcruza) · [@sanmofe](https://github.com/sanmofe) · [@dani-sie](https://github.com/dani-sie)
+
