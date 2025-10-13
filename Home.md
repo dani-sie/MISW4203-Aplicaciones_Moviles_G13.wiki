@@ -183,3 +183,16 @@ Nuestro tablero sigue la estructura solicitada por el enunciado del curso:
 
 📅 **Última actualización:** _(completa con fecha real de edición)_  
 👥 **Equipo:** Grupo 13 – MISW4203 Aplicaciones Móviles – Universidad de los Andes
+
+| ID | Nombre | Link |
+|----|---------|------|
+| HU01 | Consultar catálogo de álbumes | [Ver detalle](#hu01--consultar-catálogo-de-álbumes) |
+| HU02 | Consultar detalle de álbum | [Ver detalle](#hu02--consultar-detalle-de-álbum) |
+
+---
+
+### 🧩 HU01 – Consultar catálogo de álbumes
+(… contenido …)
+
+### 🧩 HU02 – Consultar detalle de álbum
+(… contenido …)
