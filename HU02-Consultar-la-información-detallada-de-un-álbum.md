@@ -1,5 +1,3 @@
-# 🧩 HU02 – Consultar la información detallada de un álbum
-
 **ID:** HU02  
 **Nombre:** Consultar la información detallada de un álbum  
 **Sprint:** [Sprint 1 – Catálogo base y vista detalle](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/milestone/1)  
