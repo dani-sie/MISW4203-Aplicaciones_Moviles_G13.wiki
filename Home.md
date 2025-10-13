@@ -94,36 +94,10 @@ El siguiente diagrama muestra la arquitectura visual y los flujos de navegación
 Este prototipo permite visualizar cómo cada Historia de Usuario se traduce en pantallas y componentes 
 de la aplicación móvil.
 
-> 📌 Recomendación: usa la vista de “Presentación” de Figma para navegar entre pantallas interactivas.
+<img width="822" height="755" alt="image" src="https://github.com/user-attachments/assets/04550296-11e7-4017-86f3-4d002a2eb96d" />
 
-### 🔗 Enlace directo al archivo
-[👉 Abrir diagrama en Figma](https://www.figma.com/file/XXXXXXXXX/Tu-Proyecto-MVP?type=design&node-id=0%3A1&t=YYYYYYYYYYYY)  
+[👉 Abrir diagrama en Figma](https://www.figma.com/design/SpkMUwb4zuTHOsYF8qj4RY/html.to.design-%E2%80%94-by-%E2%80%B9div%E2%80%BARIOTS-%E2%80%94-Import-websites-to-Figma-designs--web-html-css---Community-?node-id=9-891&t=IEvg8jtUWHd7uvyG-1)  
 *(reemplaza el enlace con el de tu proyecto real)*
 
----
 
-### 👀 Vista embebida (opcional)
-> Si tu wiki o README soporta HTML (por ejemplo GitHub Wiki), puedes incrustar el diagrama directamente:
 
-<div align="center" style="border:1px solid #ddd;border-radius:8px;overflow:hidden;">
-  <iframe
-    style="border:none;"
-    width="800"
-    height="450"
-    src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/file/XXXXXXXXX/Tu-Proyecto-MVP?type=design&node-id=0%3A1&t=YYYYYYYYYYYY"
-    allowfullscreen>
-  </iframe>
-</div>
-
----
-
-### 🧭 Relación con el Mapa de Navegación
-
-Cada flujo del prototipo corresponde a una de las 15 Historias de Usuario del MVP:
-
-| Grupo | Historias relacionadas |
-|--------|------------------------|
-| Navegación pública | HU01–HU06, HU09, HU10 |
-| Gestión / Backoffice | HU07–HU08, HU11–HU15 |
-
-[⬅ Volver al Mapa de Navegación](./Mapa-de-Navegacion)
