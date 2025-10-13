@@ -79,3 +79,10 @@ Cada HU contiene las tareas técnicas (*issues*) que serán implementadas a lo l
 | HU13 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU13-Crear-premios) |
 | HU14 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU14-Agregar-un-premio-a-un-artista) |
 | HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU15-Agregar-un-álbum-a-un-artista) |
+
+## 🗺️ Mapa de Navegación de Historias de Usuario
+
+El mapa de navegación muestra cómo se conectan las quince historias de usuario del MVP, 
+desde la exploración del catálogo hasta las funciones de gestión del coleccionista.
+
+👉 [Ver Mapa de Navegación completo](Mapa-de-Navegacion)
