@@ -99,5 +99,51 @@ de la aplicación móvil.
 [👉 Abrir diagrama en Figma](https://www.figma.com/design/SpkMUwb4zuTHOsYF8qj4RY/html.to.design-%E2%80%94-by-%E2%80%B9div%E2%80%BARIOTS-%E2%80%94-Import-websites-to-Figma-designs--web-html-css---Community-?node-id=9-891&t=IEvg8jtUWHd7uvyG-1)  
 *(reemplaza el enlace con el de tu proyecto real)*
 
+# 💻 Prototipo HTML del MVP
+
+El prototipo funcional de las **15 Historias de Usuario** del proyecto *MISW4203 – Aplicaciones Móviles (G13)*  
+está publicado en **GitHub Pages**, permitiendo navegar por las pantallas y flujos principales de la aplicación móvil.
+
+---
+
+## 🌐 Acceso general
+
+👉 **[Abrir prototipo completo en GitHub Pages](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/)**
+
+Este entorno HTML replica la navegación propuesta en el Mapa de Navegación y permite visualizar cada historia de usuario de manera independiente.
+
+---
+
+## 🗺️ Índice de pantallas
+
+| ID | Historia de Usuario | Enlace |
+|----|----------------------|--------|
+| HU01 | Catálogo de álbumes | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu01_albums.html) |
+| HU02 | Detalle de álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu02_album_detail.html) |
+| HU03 | Listado de artistas | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu03_artists.html) |
+| HU04 | Detalle de artista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu04_artist_detail.html) |
+| HU05 | Listado de coleccionistas | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu05_collectors.html) |
+| HU06 | Detalle de coleccionista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu06_collector_detail.html) |
+| HU07 | Crear álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu07_create_album.html) |
+| HU08 | Asociar tracks a álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu08_link_tracks.html) |
+| HU09 | Comentar álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu09_comment_album.html) |
+| HU10 | Agregar artistas favoritos | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu10_favorite_artists.html) |
+| HU11 | Agregar álbum a coleccionista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu11_add_album_to_collector.html) |
+| HU12 | Agregar músicos a banda | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu12_add_musicians_to_band.html) |
+| HU13 | Crear premios | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu13_create_award.html) |
+| HU14 | Agregar premio a artista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu14_add_award_to_artist.html) |
+| HU15 | Agregar álbum a artista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu15_add_album_to_artist.html) |
+
+---
+
+## 🧭 Relación con otras secciones de la Wiki
+
+- [Mapa de Navegación](./Mapa-de-Navegacion)  
+- [Arquitectura Funcional](./Arquitectura-Funcional)  
+- [Historias de Usuario](./Historias-de-Usuario)
+
+---
+
+> 🛈 *Este prototipo HTML fue generado con Bootstrap 4.6.2 y refleja la navegación del MVP propuesta en el curso MISW4203 – Aplicaciones Móviles.*
 
 
