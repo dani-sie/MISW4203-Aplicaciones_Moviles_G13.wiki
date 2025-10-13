@@ -13,7 +13,7 @@
 | **Cristian Rubio** | c.rubioa@uniandes.edu.co | [@cristianrubioa](https://github.com/cristianrubioa) |
 | **David Cruz** | df.cruza@uniandes.edu.co | [@dfcruza](https://github.com/dfcruza) |
 | **Santiago Mora** | s.moraf@uniandes.edu.co | [@sanmofe](https://github.com/sanmofe) |
-| **Daniel Sierra** | — | [@dani-sie](https://github.com/dani-sie) |
+| **Daniel Sierra** | dani-sie@uniandes.edu.co | [@dani-sie](https://github.com/dani-sie) |
 
 ---
 
@@ -64,18 +64,18 @@ Cada HU contiene las tareas técnicas (*issues*) que serán implementadas a lo l
 
 | ID | Nombre | Resumen | Sprint | Link |
 |----|---------|----------|---------|------|
-| HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Sprint 1 | [Ver detalle HU01](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU01-Consultar-catálogo-de-álbumes) |
-| HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Sprint 1 | [Ver detalle HU02](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU02-Consultar-la-información-detallada-de-un-álbum) |
-| HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan | Sprint 2 | [Ver detalle HU03](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU03-Consultar-el-listado-de-artistas) |
-| HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | Sprint 2 | [Ver detalle HU04](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU04-Consultar-la-información-detallada-de-un-artista) |
-| HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Sprint 2 | [Ver detalle HU05](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU05-Consultar-listado-de-coleccionistas) |
-| HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Sprint 3 | [Ver detalle HU06](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU06-Consultar-la-información-detallada-de-coleccionista) |
-| HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Sprint 3 | [Ver detalle HU07](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU07-Crear-un-álbum) |
-| HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Sprint 3 | [Ver detalle HU08](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU08-Asociar-tracks-con-un-álbum) |
-| HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Sprint 3 | [Ver detalle HU09](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU09-Comentar-un-álbum) |
-| HU10 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Sprint 3 | [Ver detalle HU10](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU10-Agregar-artistas-favoritos) |
-| HU11 | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | Sprint 3 | [Ver detalle HU11](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU11-Agregar-álbum-a-coleccionista) |
-| HU12 | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | Sprint 3 | [Ver detalle HU12](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU12-Agregar-músicos-a-una-banda) |
-| HU13 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas | Sprint 3 | [Ver detalle HU13](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU13-Crear-premios) |
-| HU14 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | Sprint 3 | [Ver detalle HU14](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU14-Agregar-un-premio-a-un-artista) |
-| HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | Sprint 3 | [Ver detalle HU15](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU15-Agregar-un-álbum-a-un-artista) |
+| HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Sprint 1 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU01-Consultar-catálogo-de-álbumes) |
+| HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Sprint 1 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU02-Consultar-la-información-detallada-de-un-álbum) |
+| HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan | Sprint 2 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU03-Consultar-el-listado-de-artistas) |
+| HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | Sprint 2 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU04-Consultar-la-información-detallada-de-un-artista) |
+| HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Sprint 2 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU05-Consultar-listado-de-coleccionistas) |
+| HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU06-Consultar-la-información-detallada-de-coleccionista) |
+| HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU07-Crear-un-álbum) |
+| HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU08-Asociar-tracks-con-un-álbum) |
+| HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU09-Comentar-un-álbum) |
+| HU10 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU10-Agregar-artistas-favoritos) |
+| HU11 | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU11-Agregar-álbum-a-coleccionista) |
+| HU12 | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU12-Agregar-músicos-a-una-banda) |
+| HU13 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU13-Crear-premios) |
+| HU14 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU14-Agregar-un-premio-a-un-artista) |
+| HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU15-Agregar-un-álbum-a-un-artista) |
