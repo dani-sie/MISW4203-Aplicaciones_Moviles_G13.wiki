@@ -84,5 +84,46 @@ Cada HU contiene las tareas técnicas (*issues*) que serán implementadas a lo l
 
 El mapa de navegación muestra cómo se conectan las quince historias de usuario del MVP, 
 desde la exploración del catálogo hasta las funciones de gestión del coleccionista.
+<img width="1860" height="960" alt="mapa-navegacion" src="https://github.com/user-attachments/assets/fc36260b-b720-445e-80ef-b6d75f23ce4d" />
 
 👉 [Ver Mapa de Navegación completo](Mapa-de-Navegacion)
+
+## 🎨 Prototipo en Figma
+
+El siguiente diagrama muestra la arquitectura visual y los flujos de navegación diseñados en **Figma**.  
+Este prototipo permite visualizar cómo cada Historia de Usuario se traduce en pantallas y componentes 
+de la aplicación móvil.
+
+> 📌 Recomendación: usa la vista de “Presentación” de Figma para navegar entre pantallas interactivas.
+
+### 🔗 Enlace directo al archivo
+[👉 Abrir diagrama en Figma](https://www.figma.com/file/XXXXXXXXX/Tu-Proyecto-MVP?type=design&node-id=0%3A1&t=YYYYYYYYYYYY)  
+*(reemplaza el enlace con el de tu proyecto real)*
+
+---
+
+### 👀 Vista embebida (opcional)
+> Si tu wiki o README soporta HTML (por ejemplo GitHub Wiki), puedes incrustar el diagrama directamente:
+
+<div align="center" style="border:1px solid #ddd;border-radius:8px;overflow:hidden;">
+  <iframe
+    style="border:none;"
+    width="800"
+    height="450"
+    src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/file/XXXXXXXXX/Tu-Proyecto-MVP?type=design&node-id=0%3A1&t=YYYYYYYYYYYY"
+    allowfullscreen>
+  </iframe>
+</div>
+
+---
+
+### 🧭 Relación con el Mapa de Navegación
+
+Cada flujo del prototipo corresponde a una de las 15 Historias de Usuario del MVP:
+
+| Grupo | Historias relacionadas |
+|--------|------------------------|
+| Navegación pública | HU01–HU06, HU09, HU10 |
+| Gestión / Backoffice | HU07–HU08, HU11–HU15 |
+
+[⬅ Volver al Mapa de Navegación](./Mapa-de-Navegacion)
