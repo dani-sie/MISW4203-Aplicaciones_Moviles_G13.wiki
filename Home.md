@@ -96,8 +96,7 @@ de la aplicación móvil.
 
 <img width="822" height="755" alt="image" src="https://github.com/user-attachments/assets/04550296-11e7-4017-86f3-4d002a2eb96d" />
 
-[👉 Abrir diagrama en Figma](https://www.figma.com/design/SpkMUwb4zuTHOsYF8qj4RY/html.to.design-%E2%80%94-by-%E2%80%B9div%E2%80%BARIOTS-%E2%80%94-Import-websites-to-Figma-designs--web-html-css---Community-?node-id=9-891&t=IEvg8jtUWHd7uvyG-1)  
-*(reemplaza el enlace con el de tu proyecto real)*
+[👉 Abrir diagrama en Figma](https://www.figma.com/design/SpkMUwb4zuTHOsYF8qj4RY/html.to.design-%E2%80%94-by-%E2%80%B9div%E2%80%BARIOTS-%E2%80%94-Import-websites-to-Figma-designs--web-html-css---Community-?node-id=9-891&t=IEvg8jtUWHd7uvyG-1)
 
 # 💻 Prototipo HTML del MVP
 
