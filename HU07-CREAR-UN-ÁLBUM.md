@@ -63,7 +63,7 @@ Al terminar la creación, el usuario será redirigido a la vista de álbumes (HU
 ## 📅 Milestone asociado
 
 🏁 **[Sprint 3 – Funcionalidades avanzadas](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/milestone/3)**  
-_Fecha estimada de entrega:_ **Semana 6 del ciclo de desarrollo.**
+_Fecha estimada de entrega:_ **Semana 8 del ciclo de desarrollo.**
 
 ---
 
