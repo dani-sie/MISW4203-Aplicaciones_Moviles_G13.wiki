@@ -16,7 +16,7 @@ Esta historia mostrará el detalle de un coleccionista registrado en la platafor
 ## 🎯 Criterios de aceptación
 
 1. El usuario puede acceder al detalle de un coleccionista haciendo click en la imagen de perfil o nombre completo/alias.  
-2. Los datos provienen del endpoint `GET /collectors`.
+2. Los datos provienen del endpoint `GET /:collectorId`.
 4. El diseño debe seguir las pautas de Material Design.  
 5. Se deben manejar correctamente los estados de carga y error.  
 
@@ -27,8 +27,8 @@ Esta historia mostrará el detalle de un coleccionista registrado en la platafor
 - **Plataforma:** Android Studio (Kotlin).  
 - **Arquitectura:** MVVM.  
 - **Componentes:** `RecyclerView`, `CardView`, `ImageView`, `TextView`.  
-- **API:** `GET /collectors` del backend [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils).  
-- **Navegación:** clic en `CollectorItem` → `CollectorDetailFragment` (HU06).  
+- **API:** `GET /collectorId` del backend [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils).  
+- **Navegación:** `CollectorDetailFragment`.  
 - **Gestión de estado:** `LiveData` + `ViewModel`.  
 - **Testing:** unitarios (ViewModel) y de interfaz (Espresso).  
 
@@ -38,18 +38,17 @@ Esta historia mostrará el detalle de un coleccionista registrado en la platafor
 
 | ID | Tarea | Descripción | Responsable | Estado | Issue |
 |----|--------|--------------|--------------|---------|--------|
-| HU06-01 | Diseño UI listado de coleccionistas | Crear mockup del listado mostrando foto, nombre, correo y álbumes. | [Cristian Rubio](https://github.com/cristianrubioa) | 🟡 Pendiente | [Issue #48](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/48) |
-| HU06-02| Implementar layout XML y RecyclerView | Implementar la interfaz XML del listado en Android. | [Camilo Rojas](https://github.com/CamiloRojas-96) | 🟡 Pendiente | [Issue #49](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/49) |
-| HU06-03| Integrar API GET /collectors | Conectar el listado con el backend y mostrar datos reales. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | [Issue #50](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/50) |
-| HU06-04| Pruebas funcionales de listado | Verificar renderizado, scroll, carga de datos y navegación a HU06. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | [Issue #51](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/51) |
+| HU06-01 | Diseño UI detalle de coleccionista | Crear mockup del detalle mostrando foto, nombre, correo y álbumes. | [Cristian Rubio](https://github.com/cristianrubioa) | 🟡 Pendiente | [Issue #48](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/48) |
+| HU06-02| Implementar layout y RecyclerView | Implementar la interfaz del detalle en Android. | [Camilo Rojas](https://github.com/CamiloRojas-96) | 🟡 Pendiente | [Issue #49](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/61) |
+| HU06-03| Integrar API GET /:collectorId | Conectar el detalle con el backend y mostrar datos reales. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | [Issue #56](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/56) |
+| HU06-04| Pruebas funcionales de listado | Verificar renderizado, scroll, carga de datos y navegación a HU06. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | [Issue #54](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/54) |
 | HU06-05| Documentar HU05 | Registrar evidencias de diseño, implementación y pruebas en la Wiki. | [Daniel Sierra](https://github.com/dani-sie) | 🟡 Pendiente | [Issue #53](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/53) |
 
 ---
 
 ## 🔗 Dependencias
 
-- ⬅️ Depende de: [HU04 – Consultar detalle de artista](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU04-Consultar-la-información-detallada-de-un-artista)  
-- ➡️ Precede a: [HU06 – Consultar detalle de coleccionista](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU06-Consultar-detalle-de-coleccionista)  
+- ⬅️ Depende de: [HU05 – Consultar listado de coleccionistas](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU05-Consultar-listado-de-coleccionistas) 
 
 ---
 
@@ -62,8 +61,7 @@ _Fecha estimada de entrega:_ **Semana 8 del ciclo de desarrollo.**
 
 ## 🧩 Resultado esperado
 
-El usuario podrá visualizar una lista de coleccionistas clara, navegable y actualizada con los datos del backend,  
-permitiendo posteriormente consultar el detalle de cada perfil (HU06).  
+El usuario podrá visualizar consultar el detalle de un coleccionista, con información navegable y actualizada del backend sobre los albumes e información del coleccionista como nombre/alias y correo.
 Esta HU completa el módulo de exploración social dentro de la app **Vinilos**.
 
 ---
