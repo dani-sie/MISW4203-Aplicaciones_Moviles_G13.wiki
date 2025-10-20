@@ -74,11 +74,7 @@ Cada HU contiene las tareas técnicas (*issues*) que serán implementadas a lo l
 | HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU08-Asociar-tracks-con-un-álbum) |
 | HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU09-Comentar-un-álbum) |
 | HU10 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU10-Agregar-artistas-favoritos) |
-| HU11 | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU11-Agregar-álbum-a-coleccionista) |
-| HU12 | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU12-Agregar-músicos-a-una-banda) |
-| HU13 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU13-Crear-premios) |
-| HU14 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU14-Agregar-un-premio-a-un-artista) |
-| HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU15-Agregar-un-álbum-a-un-artista) |
+
 
 ## 🗺️ Mapa de Navegación de Historias de Usuario
 
@@ -128,11 +124,7 @@ Este entorno HTML replica la navegación propuesta en el Mapa de Navegación y p
 | HU08 | Asociar tracks a álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu08_link_tracks.html) |
 | HU09 | Comentar álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu09_comment_album.html) |
 | HU10 | Agregar artistas favoritos | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu10_favorite_artists.html) |
-| HU11 | Agregar álbum a coleccionista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu11_add_album_to_collector.html) |
-| HU12 | Agregar músicos a banda | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu12_add_musicians_to_band.html) |
-| HU13 | Crear premios | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu13_create_award.html) |
-| HU14 | Agregar premio a artista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu14_add_award_to_artist.html) |
-| HU15 | Agregar álbum a artista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu15_add_album_to_artist.html) |
+
 
 ---
 
