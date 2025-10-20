@@ -51,6 +51,24 @@ Nuestro proyecto cuenta con tres iteraciones principales (*sprints*) que estruct
 
 ---
 
+---
+
+## 🧭 Secciones de Iteraciones del Proyecto
+
+A continuación se presentan las secciones correspondientes a cada fase del desarrollo de la aplicación **Vinilos Mobile – Grupo 13**, siguiendo la estructura solicitada en el *Sprint de Inception*.
+
+| Fase | Descripción | Enlace |
+|------|--------------|--------|
+| 🚀 **Inception** | Planeación inicial del proyecto: backlog de producto, distribución de historias, estimaciones, diseño UX/UI y reglas de trabajo del equipo. | [Ver sección Inception](./Inception) |
+| 🏁 **Sprint 1 – Base de la App** | Implementación de las dos primeras historias del MVP (HU01–HU02): catálogo y detalle de álbumes. | [Ver Sprint 1](./Sprint-1) |
+| ⚙️ **Sprint 2 – Funcionalidades principales** | Desarrollo de las historias HU03–HU05: artistas y coleccionistas. | [Ver Sprint 2](./Sprint-2) |
+| 🚀 **Sprint 3 – Funcionalidades avanzadas y cierre del MVP** | Implementación de las historias HU06–HU08: detalle de coleccionista, creación de álbum y asociación de tracks. | [Ver Sprint 3](./Sprint-3) |
+
+---
+
+> 📌 *Cada sección documenta los objetivos, historias de usuario, tareas, responsables, resultados y retrospectivas correspondientes a su iteración.*
+
+
 ## 🧾 Backlog de Producto
 
 El backlog de producto está organizado según las **historias de usuario HU01–HU08** seleccionadas del repositorio oficial de *Vinilos Web*.  
