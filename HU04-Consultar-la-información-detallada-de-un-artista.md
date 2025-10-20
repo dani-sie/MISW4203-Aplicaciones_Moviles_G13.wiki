@@ -45,18 +45,6 @@ La vista se accede desde el listado de artistas (HU03) al hacer clic en cualquie
 
 ---
 
-## 🧩 Tareas e *issues* asociados
-
-| ID | Tarea | Descripción | Responsable | Estado | Issue |
-|----|--------|--------------|--------------|---------|--------|
-| HU04-01| Diseño UI detalle artista | Crear mockup detallado del perfil de artista con secciones de álbumes y premios. | [Cristian Rubio](https://github.com/cristianrubioa) | 🟡 Pendiente | [Issue #43](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/43) |
-| HU04-02| Implementar layout XML de detalle | Implementar vista XML con scroll y secciones colapsables. | [Camilo Rojas](https://github.com/CamiloRojas-96) | 🟡 Pendiente | [Issue #44](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/44) |
-| HU04-03| Integrar API GET /performers/{id} | Conectar la vista al backend y mostrar datos reales. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | [Issue #45](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/45) |
-| HU04-04| Pruebas funcionales de detalle | Verificar renderizado de datos, navegación a álbum y errores. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | [Issue #46](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/46) |
-| HU04-05| Documentar HU04 | Actualizar Wiki con evidencias del diseño y funcionalidad. | [Daniel Sierra](https://github.com/dani-sie) | 🟡 Pendiente | [Issue #47](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/47) |
-
----
-
 ## 🔗 Dependencias
 
 - ⬅️ Depende de: [HU03 – Consultar listado de artistas](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU03-Consultar-el-listado-de-artistas)  
