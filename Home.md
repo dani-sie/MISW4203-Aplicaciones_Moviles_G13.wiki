@@ -50,6 +50,25 @@ Nuestro proyecto cuenta con tres iteraciones principales (*sprints*) que estruct
 | 🚀 **Sprint 3 – Funcionalidades avanzadas** | HU06–HU08: Comentarios, favoritos y colección. | Semana 7–8 | [Milestone 3](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/milestone/3) |
 
 ---
+---
+
+## 🗓️ Actas de Reunión del Equipo
+
+Esta sección registra las reuniones formales del equipo **Vinilos Mobile – Grupo 13** realizadas durante las distintas fases del proyecto.  
+Cada acta documenta acuerdos, avances, compromisos y evidencias de cumplimiento de los criterios del curso **MISW4203 – Aplicaciones Móviles**.
+
+| Fecha | Tema principal | Tipo de reunión | Enlace al acta |
+|--------|----------------|------------------|----------------|
+| 2025-10-19 | Ajustes post-tutoría del Inception y aplicación de observaciones | Seguimiento / Corrección | [Acta 2025-10-19 – Ajustes Inception](./docs/actas/2025-10-19) |
+| — | — | — | — |
+
+> 📌 *Cada acta incluye: asistentes, temas tratados, acciones tomadas, resultados, próximos pasos y responsables.*
+
+---
+
+### 📁 Ubicación de las actas
+
+Las actas oficiales se almacenan en el directorio del repositorio:
 
 ---
 
