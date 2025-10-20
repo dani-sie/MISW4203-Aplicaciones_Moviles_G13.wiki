@@ -38,17 +38,7 @@ El usuario podrá hacer clic sobre un artista para ver su información completa 
 
 ---
 
-## 🧩 Tareas e *issues* asociados
 
-| ID | Tarea | Descripción | Responsable | Estado | Issue |
-|----|--------|--------------|--------------|---------|--------|
-| UI05 | Diseño UI listado de artistas | Crear mockup del listado de artistas (imagen, nombre, género) en Figma. | [Cristian Rubio](https://github.com/cristianrubioa) | 🟡 Pendiente | [Issue #38](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/38) |
-| UI06 | Implementar vista XML y RecyclerView | Crear el layout XML con `RecyclerView` y `CardView` para mostrar artistas. | [Camilo Rojas](https://github.com/CamiloRojas-96) | 🟡 Pendiente | [Issue #39](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/39) |
-| API03 | Integrar API `GET /performers` | Conectar la vista con el endpoint de artistas y mostrar datos dinámicos. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | [Issue #40](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/40) |
-| TEST03 | Pruebas funcionales de listado | Probar carga de datos, renderizado de tarjetas y navegación hacia HU04. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | [Issue #41](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/41) |
-| DOC03 | Documentar HU03 | Registrar el diseño, flujo, endpoints y evidencia en la Wiki. | [Daniel Sierra](https://github.com/dani-sie) | 🟡 Pendiente | [Issue #42](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/42) |
-
----
 
 ## 🔗 Dependencias
 
