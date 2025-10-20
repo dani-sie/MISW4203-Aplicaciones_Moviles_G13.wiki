@@ -72,8 +72,7 @@ Cada HU contiene las tareas técnicas (*issues*) que serán implementadas a lo l
 | HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU06-Consultar-la-información-detallada-de-coleccionista) |
 | HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU07-Crear-un-álbum) |
 | HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU08-Asociar-tracks-con-un-álbum) |
-| HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU09-Comentar-un-álbum) |
-| HU10 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Sprint 3 | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU08-ASOCIAR-TRACKS-CON-UN-ALBUM) |
+
 
 
 ## 🗺️ Mapa de Navegación de Historias de Usuario
