@@ -121,9 +121,8 @@ Este entorno HTML replica la navegación propuesta en el Mapa de Navegación y p
 | HU05 | Listado de coleccionistas | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu05_collectors.html) |
 | HU06 | Detalle de coleccionista | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu06_collector_detail.html) |
 | HU07 | Crear álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu07_create_album.html) |
-| HU08 | Asociar tracks a álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu08_link_tracks.html) |
-| HU09 | Comentar álbum | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu09_comment_album.html) |
-| HU10 | Agregar artistas favoritos | [Ver](https://dani-sie.github.io/MISW4203-Aplicaciones_Moviles_G13/hu10_favorite_artists.html) |
+| HU08 | Asociar tracks a álbum | [Ver](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/HU08-ASOCIAR-TRACKS-CON-UN-ALBUM) |
+
 
 
 ---
