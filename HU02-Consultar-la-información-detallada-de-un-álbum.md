@@ -46,17 +46,7 @@ Esta pantalla se mostrará al seleccionar un álbum desde el catálogo (HU01) y 
 
 ---
 
-## 🧩 Tareas e *issues* asociados
 
-| ID | Tarea | Descripción | Responsable | Estado | Issue |
-|----|--------|--------------|--------------|---------|--------|
-| HU02-01 | Diseño UI Detalle de Álbum | Crear mockup detallado en Figma para la pantalla de información del álbum. | [Cristian Rubio](https://github.com/cristianrubioa) | 🟡 Pendiente | [Issue #6](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/33) |
-| HU02-02 | Implementar vista XML y componentes | Crear layout `fragment_album_detail.xml` con `ScrollView` y secciones dinámicas. | [Camilo Rojas](https://github.com/CamiloRojas-96) | 🟡 Pendiente | [Issue #7](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/34) |
-| HU02-03 | Integrar API `GET /albums/{id}` | Obtener datos del álbum seleccionado y mostrarlos en pantalla. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | [Issue #8](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/35) |
-| HU02-04 | Pruebas de detalle de álbum | Validar carga de datos, scroll y navegación hacia HU09. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | [Issue #9](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/36) |
-| HU02-05 | Documentar HU02 | Actualizar Wiki con el diseño, endpoints y flujos de esta pantalla. | [Daniel Sierra](https://github.com/dani-sie) | 🟡 Pendiente | [Issue #10](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/issues/37) |
-
----
 
 ## 🔗 Dependencias
 
