@@ -83,22 +83,7 @@ La acción se inicia desde la **vista de detalle del álbum (HU02)** mediante un
   - Agregar existente, crear nuevo, eliminar, reorden y confirmar.  
   - Estados vacíos y errores visibles.
 
----
 
-## 🧩 Tareas e *issues* asociados
-
-| ID | Tarea | Descripción | Responsable | Estado | Issue |
-|----|------|-------------|-------------|--------|-------|
-| HU08-01 | Diseño UX en Figma | Flujo “Gestionar tracks”: buscar, crear, lista, reorden, confirmar. | [Cristian Rubio](https://github.com/cristianrubioa) | 🟡 Pendiente | #62 |
-| HU08-02 | Layout XML / BottomSheet | Implementar vistas (lista + formulario + búsqueda). | [Camilo Rojas](https://github.com/CamiloRojas-96) | 🟡 Pendiente | #63 |
-| HU08-03 | Modelo y utilidades | Entidades `Track`, mapper duración `mm:ss ↔︎ s`, diffutil. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | #64 |
-| HU08-04 | Integración API | Crear/Asociar/Eliminar/Reordenar con repositorio y manejo de errores. | [David Cruz](https://github.com/dfcruza) | 🟡 Pendiente | #65 |
-| HU08-05 | Estado en ViewModel | Estados `loading/success/error`, lista local y commit final. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | #66 |
-| HU08-06 | Pruebas Unit/Integration | ViewModel + Repository (mocks), validaciones y errores. | [Santiago Mora](https://github.com/sanmofe) | 🟡 Pendiente | #67 |
-| HU08-07 | Pruebas UI (Espresso) | Flujo feliz + eliminar + reorden + fallo de red con reintento. | [Daniel Sierra](https://github.com/dani-sie) | 🟡 Pendiente | #68 |
-| HU08-08 | Wiki HU08 | Documentar endpoints reales, decisiones y evidencias. | [Daniel Sierra](https://github.com/dani-sie) | 🟡 Pendiente | #69 |
-
-> **Nota:** Reemplazar `#62…#69` por los números reales cuando creen los issues.
 
 ---
 
