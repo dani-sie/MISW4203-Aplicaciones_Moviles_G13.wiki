@@ -6,8 +6,7 @@
 **Hora:** 6:00 p.m. – 7:30 p.m.  
 **Lugar:** Google Meet  
 
-**Asistentes:**  
-- Camilo Rojas  
+**Asistentes:**    
 - Cristian Rubio  
 - David Cruz  
 - Santiago Mora  
