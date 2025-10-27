@@ -60,7 +60,8 @@ Cada acta documenta acuerdos, avances, compromisos y evidencias de cumplimiento 
 | Fecha | Tema principal | Tipo de reunión | Enlace al acta |
 |--------|----------------|------------------|----------------|
 | 2025-10-19 | Ajustes post-tutoría del Inception y aplicación de observaciones | Seguimiento / Corrección | [Acta 2025-10-19 – Ajustes Inception](./docs/actas/2025-10-19) |
-| — | — | — | — |
+|2025-10-20|Revisión progreso sprint 1|seguimiento|[Acta 2025-10-20 – Seguimiento sprint 1](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/Acta-reunión-semana-3)|
+|2025-10-25|Revisión entregables sprint 1|seguimiento|[Acta 2025-10-25 – Seguimiento sprint 1](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/wiki/Acta-de-reunión-semana-4)|
 
 > 📌 *Cada acta incluye: asistentes, temas tratados, acciones tomadas, resultados, próximos pasos y responsables.*
 
@@ -68,7 +69,7 @@ Cada acta documenta acuerdos, avances, compromisos y evidencias de cumplimiento 
 
 ### 📁 Ubicación de las actas
 
-Las actas oficiales se almacenan en el directorio del repositorio:
+Las actas oficiales se almacenan en el directorio del [repositorio](https://github.com/dani-sie/MISW4203-Aplicaciones_Moviles_G13/tree/main/docs/actas)
 
 ---
 
