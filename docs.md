@@ -50,12 +50,6 @@ Incorporar las observaciones realizadas por el tutor en la primera revisión del
 
 ---
 
-## 📎 Anexos
-- Grabación de reunión: *(enlace Google Drive del equipo)*  
-- Capturas del tablero actualizado: *(opcional, ubicadas en `/docs/evidencias`)*  
-
----
-
 ## 🧾 Responsables de actualización
 
 | Rol | Nombre | Acción |
