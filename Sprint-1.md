@@ -7,10 +7,10 @@ Implementar las dos primeras historias del MVP (HU01 y HU02): catálogo y detall
 
 ## 🧩 Historias de Usuario
 
-| ID | Nombre | Puntos | Responsable | Estado |
-|----|---------|---------|--------------|---------|
-| HU01 | Consultar catálogo de álbumes | 3 |  | 🟡 |
-| HU02 | Consultar detalle de un álbum | 3 |  | 🟡 |
+| ID | Nombre | Puntos | Estado |
+|----|---------|--------|--------|
+| HU01 | Consultar catálogo de álbumes | 3 | 🟡 |
+| HU02 | Consultar detalle de un álbum | 3 | 🟡 |
 
 ---
 
@@ -31,4 +31,4 @@ Implementar las dos primeras historias del MVP (HU01 y HU02): catálogo y detall
 
 ## 🔄 Retrospectiva
 - **Fortalezas:** buena coordinación inicial, comunicación fluida.  
-- **Mejoras:** definir pipeline de integración continua.  
+- **Mejoras:** definir pipeline de integración continua, revisión de manejo de permisos y GitFlow establecidos.
