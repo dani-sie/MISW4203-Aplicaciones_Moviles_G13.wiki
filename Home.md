@@ -21,7 +21,7 @@
 
 - **Día:** Lunes  
 - **Hora:** 6:00 p.m. – 7:00 p.m. (GMT-5, hora Colombia)  
-- **Lugar:** Google Meet (enlace compartido en Slack del grupo)  
+- **Lugar:** Google Meet  
 - **Asistencia:** Obligatoria para todos los miembros  
 
 ---
