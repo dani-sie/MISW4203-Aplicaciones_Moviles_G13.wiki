@@ -142,4 +142,4 @@
 
 ---
 
-**Próxima reunión:** Lunes 28 de octubre, 18:00 (Sprint Planning - Sprint 2)
+**Próxima reunión:** Lunes 27 de octubre, 18:00 (Sprint Planning - Sprint 2)
