@@ -54,9 +54,9 @@ Validar las funcionalidades implementadas en la Iteración 1 mediante pruebas au
 | HU02 | Consultar detalle de álbum | 3 |
 | HU03 | Consultar listado de artistas | 2 |
 | HU04 | Consultar detalle de artista | 3 |
-| HU05 | Consultar listado de coleccionistas | 2 |
+| HU05 | Consultar listado de coleccionistas | 3 |
 | HU06 | Consultar detalle de coleccionista | 3 |
-| **TOTAL** | | **16** |
+| **TOTAL** | | **17** |
 
 ### Casos de Prueba por HU
 
@@ -116,7 +116,7 @@ Los defectos encontrados se reportarán como issues en GitHub con etiqueta `bug`
 
 ## 8. Criterios de Éxito
 
-- ✅ 16 casos de prueba E2E implementados con Espresso
+- ✅ 17 casos de prueba E2E implementados con Espresso
 - ✅ 100% de pruebas ejecutadas exitosamente
 - ✅ Resultados documentados en la Wiki
 - ✅ App funciona sin errores en Android API 21+
