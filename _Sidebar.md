@@ -3,7 +3,7 @@
 - [Clases](Diagrama-de-clases)
 - [Componentes](Diagrama-de-componentes)
 - [Paquetes](Diagrama-de-paquetes)
-- [Secuncial](Diagrama-de-secuencia)
+- [Secuencial](Diagrama-de-secuencia)
 - [Prototipo -> Figma](https://www.figma.com/design/SpkMUwb4zuTHOsYF8qj4RY/html.to.design-%E2%80%94-by-%E2%80%B9div%E2%80%BARIOTS-%E2%80%94-Import-websites-to-Figma-designs--web-html-css---Community-?node-id=9-891&t=IEvg8jtUWHd7uvyG-1)
 - [Mapa de navegación](Mapa-de-Navegacion)
 ----------
