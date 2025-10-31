@@ -9,7 +9,6 @@
 
 | Nombre | Correo | GitHub |
 |---------|---------|---------|
-| **Camilo Rojas** | pc.rojasp1@uniandes.edu.co | [@CamiloRojas-96](https://github.com/CamiloRojas-96) |
 | **Cristian Rubio** | c.rubioa@uniandes.edu.co | [@cristianrubioa](https://github.com/cristianrubioa) |
 | **David Cruz** | df.cruza@uniandes.edu.co | [@dfcruza](https://github.com/dfcruza) |
 | **Santiago Mora** | s.moraf@uniandes.edu.co | [@sanmofe](https://github.com/sanmofe) |
