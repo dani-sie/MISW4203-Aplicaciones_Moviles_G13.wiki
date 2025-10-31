@@ -1,6 +1,6 @@
 # Acta de Reunión - Semana 4 (Grupo 13)
 
-**Fecha:** 2025-10-25  
+**Fecha:** 2025-10-27  
 **Hora:** 17:30 - 18:45 (GMT-5)  
 **Lugar:** Google Meet
 
@@ -139,7 +139,8 @@
 - Se reconoció la colaboración efectiva entre todos los miembros
 - La estrategia de pruebas E2E fue clave para asegurar calidad
 - Se acordó mantener el mismo nivel de calidad para Sprint 2
+- Se va corregir los puntos del feedback obtenido en la semana 3
 
 ---
 
-**Próxima reunión:** Lunes 27 de octubre, 18:00 (Sprint Planning - Sprint 2)
+**Próxima reunión:** Lunes 03 de Noviembre, 18:00 (Sprint Planning - Sprint 2)
