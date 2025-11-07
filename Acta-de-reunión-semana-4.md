@@ -1,146 +1,121 @@
-# Acta de Reunión - Semana 4 (Grupo 13)
+# Acta de Reunión - Semana 5 (Grupo 13)
 
-**Fecha:** 2025-10-27  
-**Hora:** 17:30 - 18:45 (GMT-5)  
+**Fecha:** 2025-11-04  
+**Hora:** 18:00 - 19:00 (GMT-5)  
 **Lugar:** Google Meet
 
 ---
 
 ## Asistentes
 
-| Nombre | Correo | GitHub |
-|--------|--------|--------|
-| Cristian Rubio | c.rubioa@uniandes.edu.co | [@cristianrubioa](https://github.com/cristianrubioa) |
-| David Cruz | df.cruza@uniandes.edu.co | [@dfcruza](https://github.com/dfcruza) |
-| Santiago Mora | s.moraf@uniandes.edu.co | [@sanmofe](https://github.com/sanmofe) |
-| Daniel Sierra | dani-sie@uniandes.edu.co | [@dani-sie](https://github.com/dani-sie) |
+| Nombre         | Correo                     | GitHub                                           |
+|----------------|----------------------------|--------------------------------------------------|
+| Cristian Rubio | c.rubioa@uniandes.edu.co   | [@cristianrubioa](https://github.com/cristianrubioa) |
+| David Cruz     | df.cruza@uniandes.edu.co   | [@dfcruza](https://github.com/dfcruza)               |
+| Santiago Mora  | s.moraf@uniandes.edu.co    | [@sanmofe](https://github.com/sanmofe)               |
+| Daniel Sierra  | dani-sie@uniandes.edu.co   | [@dani-sie](https://github.com/dani-sie)             |
 
 ---
 
 ## Orden del día
 
-1. Revisión de entregables de Sprint 1
-2. Validación de pruebas E2E
-3. Preparación de release v1.0.0
-4. Planificación de Sprint 2
+1. Revisión de objetivos para la primera semana de la iteración 2  
+2. Actualización de documentación en la Wiki  
+3. Verificación de acceso y configuración del repositorio  
+4. Planificación de tareas para HU07 y HU08  
+5. Revisión del tablero de issues y asignaciones
 
 ---
 
-## Logros del Sprint 1
+## Objetivos de la Semana 5 (Iteración 2)
 
-### ✅ Funcionalidades Implementadas
-- **HU01:** Consultar catálogo de álbumes
-- **HU02:** Consultar detalle de un álbum
-- **HU03:** Consultar listado de artistas
-- **HU04:** Consultar detalle de un artista
-- **HU05:** Consultar listado de coleccionistas
-- **HU06:** Consultar detalle de un coleccionista
+### Acceso y Repositorio
+- Verificar que **el equipo Uniandes** accede al repositorio (código, releases y Wiki).
+- Mantener **GitFlow**:
+  - `main`: base estable con `v1.0.0`.
+  - `develop`: rama activa de iteración 2.
+  - Features: `feature/HU07-crear-album`, `feature/HU08-asociar-tracks`.
 
-### ✅ Calidad
-- **17/17 pruebas E2E** ejecutadas exitosamente (100%)
-- **Estrategia de pruebas** documentada y publicada en Wiki
-- **App sin crashes** en Android L+ (API 21+)
+### Documentación en la Wiki
+- Agregar **gráfica de velocidad** del Sprint 1 y **reflexión** de estimación.
+- Actualizar **estrategia de pruebas** de la iteración 2.
+- Publicar **diseño arquitectónico** extendido (clases, componentes y flujos de HU07/HU08).
 
-### ✅ Arquitectura
-- **Diagramas arquitectónicos** creados (clases, paquetes, componentes)
-- **Patrones implementados:** MVVM, Repository, Service Adapter
-- **Stack tecnológico:** Kotlin, Compose, Retrofit, Room, Dagger 2
+### Configuración del Repositorio
+- Publicar **APK del release `v2.0.0`** en GitHub Releases.
+- Etiquetar la versión como **release oficial `v2.0.0`**.
+- Iniciar commits de avance de iteración 2 en `develop` mediante PRs con **Squash and Merge**.
 
-### ✅ Documentación
-- **README** completo con instrucciones de build y testing
-- **Wiki** actualizada con estrategia de pruebas y diagramas
-- **APK** disponible en repositorio (v1.0.0)
+### Tablero del Proyecto
+- Registrar **issues de las 3 iteraciones** y asignarlos.
+- Alinear estados (To Do / In Progress / In Review / Done) con responsables.
+- Trazabilidad de PRs vinculados a issues.
 
 ---
 
-## Distribución de Trabajo - Sprint 1 (Resumen)
+## Distribución de Trabajo - Semana 5
 
 ### Cristian Rubio
-- Configuración de infraestructura (Dagger, Room, Retrofit)
-- Implementación de arquitectura MVVM base
-- HU01-HU02 (Álbumes) - ViewModels, Repositories, Services
-- Navegación entre pantallas
-- Diagramas arquitectónicos
-- Pruebas E2E (implementación y corrección de fallos)
-- Configuración de releases y APK
+- Configurar y auditar **GitFlow**; revisar PRs iniciales.
+- Iniciar **HU07 (Crear álbum)**: ViewModel + Repository + casos de uso.
+- Actualizar **diseño arquitectónico** en Wiki.
 
 ### Santiago Mora
-- HU03-HU04 (Artistas) - ViewModels, Repositories, UI
-- Integración con API de artistas
-- Pruebas E2E para artistas
-- Revisión de código
+- Desarrollar **HU08 (Asociar tracks)**: UI Compose + Service Adapter.
+- Verificar consumo de **API REST** y manejo de errores.
+- Crear/actualizar issues y asignaciones.
 
 ### Daniel Sierra
-- HU05-HU06 (Coleccionistas) - ViewModels, Repositories, UI
-- Documentación de estrategia de pruebas
-- Actualización de Wiki
-- Revisión de código
+- Actualizar **estrategia de pruebas** en Wiki (E2E HU07/HU08).
+- Preparar pruebas automatizadas (Espresso/Kraken) iniciales.
+- Validar cobertura mínima y criterios de aceptación.
 
 ### David Cruz
-- Diseño de UI/UX con Jetpack Compose
-- Componentes reutilizables (cards, listas)
-- Integración de Coil para carga de imágenes
-- Revisión de diseño visual
+- Diseñar pantallas y **componentes reutilizables** (Compose) para HU07/HU08.
+- Asegurar consistencia visual con guía de estilos.
+- Prototipos y handoff en el repositorio/Wiki.
 
 ---
 
-## Decisiones tomadas
+## Decisiones Tomadas
 
-### 1. Release v1.0.0
-- **APK generado:** `vinilos-v1.0.0.apk` (12 MB)
-- **Tag de release:** `v1.0.0` (pendiente de crear)
-- **Publicación:** GitHub Releases
-
-### 2. Mejoras Identificadas
-- Optimizar caché de imágenes
-- Agregar indicadores de carga más visuales
-- Mejorar manejo de errores de red
-
-### 3. Sprint 2 - Planificación Inicial
-- **Objetivo:** Funcionalidades de creación y gestión
-- **HUs candidatas:** HU07 (Crear álbum), HU08 (Asociar tracks)
-- **Duración:** 2 semanas (28 oct - 10 nov)
+1. **GitFlow obligatorio** con PRs usando **Squash and Merge**.  
+2. **`v2.0.0`** será el **release** base de la iteración 2 (APK en Releases).  
+3. Priorizar **HU07** y **HU08** en esta semana.  
+4. Publicar **velocidad y reflexión del Sprint 1** en Wiki antes del **2025-11-07**.  
+5. Incluir **micro-optimizaciones** (red/caché) como tareas técnicas paralelas.
 
 ---
 
 ## Acuerdos
 
-1. **Tag de release:** Crear `v1.0.0` antes del 26 de octubre
-2. **Retrospectiva:** Documentar lecciones aprendidas
-3. **Code freeze:** No más cambios en `main` hasta después del release
-4. **Celebración:** Reconocimiento del trabajo en equipo 🎉
-
----
-
-## Métricas del Sprint
-
-- **Duración:** 2 semanas
-- **HUs completadas:** 6/6 (100%)
-- **Pruebas E2E:** 17/17 exitosas (100%)
-- **Commits:** ~45 commits
-- **PRs mergeados:** ~12 PRs
-- **Puntuación del proyecto:** 92/100 (92%)
+1. Cada miembro realizará **≥1 contribución en `develop`** antes del viernes.  
+2. El tablero reflejará **estado actualizado** y responsables por issue.  
+3. Revisión de **Wiki completa** en la siguiente reunión (documentación esperada).  
+4. Integrar **pruebas E2E iniciales** para HU07 al cierre de la semana.
 
 ---
 
 ## Próximos pasos
 
-1. ✅ Crear tag de release `v1.0.0`
-2. ✅ Publicar release en GitHub
-3. ⏳ Documentar retrospectiva de Sprint 1
-4. ⏳ Planificar Sprint 2 en detalle
-5. ⏳ Definir asignaciones para HU07-HU08
+- [ ] Actualizar Wiki con:
+  - Gráfica de velocidad Sprint 1  
+  - Reflexión de estimación  
+  - Estrategia de pruebas (iteración 2)  
+  - Diseño arquitectónico extendido  
+- [ ] Crear y asignar issues del Sprint 2  
+- [ ] Avanzar desarrollo de HU07 y HU08  
+- [ ] Integrar commits bajo GitFlow (PRs con Squash and Merge)  
+- [ ] Documentar **micro-optimizaciones** y primeros resultados de pruebas
 
 ---
 
 ## Observaciones
 
-- El equipo destacó el liderazgo técnico de Cristian Rubio en la configuración de infraestructura y arquitectura
-- Se reconoció la colaboración efectiva entre todos los miembros
-- La estrategia de pruebas E2E fue clave para asegurar calidad
-- Se acordó mantener el mismo nivel de calidad para Sprint 2
-- Se va corregir los puntos del feedback obtenido en la semana 3
+- Trabajo colaborativo y distribución clara de responsabilidades.  
+- Reforzar calidad de código y documentación.  
+- **Revisión intermedia:** sábado **2025-11-08** para validar avances.
 
 ---
 
-**Próxima reunión:** Lunes 03 de Noviembre, 18:00 (Sprint Planning - Sprint 2)
+**Próxima reunión:** Lunes **2025-11-10**, 18:00 (Sprint Review - Semana 6)
