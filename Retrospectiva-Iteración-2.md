@@ -56,10 +56,10 @@
 
 ```mermaid
 graph LR
-    A["✅ FORTALEZAS"] --> B["Calidad de Código"]
+    A["✅ FORTALEZAS"] --> B["Revisión Temprana de Código"]
     A --> C["Pruebas E2E 100%"]
-    A --> D["Documentación Técnica"]
-    A --> E["Cumplimiento de HUs"]
+    A --> D["Git Flow"]
+    A --> E["Versionamiento"]
 
     F["⚠️ ÁREAS DE MEJORA"] --> G["Antelación en las tareas"]
     F --> H["Delegación"]
