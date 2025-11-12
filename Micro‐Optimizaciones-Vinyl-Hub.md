@@ -2,9 +2,9 @@
 
 ## Resumen Ejecutivo
 
-**Fecha:** 2025-11-11 20:37:43  
+**Fecha:** 2025-11-09 20:37:43  
 **Total de fixes aplicados:** 3 categorías principales  
-**Archivos modificados:** 17 archivos  
+**Archivos modificados:** 17
 **Severidad:** Media-Alta  
 **Estado:** ✅ Completado (segunda iteración aplicada)
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Detalles de Cambios
+## Detalles de los Cambios
 
 ### Fix A: Extracción de Literales Duplicados
 
@@ -37,7 +37,7 @@
 - Creación de objeto `TestConstants` con todas las constantes de tests
 - Constantes extraídas: navegación, títulos, mensajes de carga, controles, content descriptions
 
-**Código creado:**
+**Ejemplo código creado:**
 ```kotlin
 object TestConstants {
     const val NAV_ALBUMS = "Ver Catálogo de Álbumes"
@@ -90,9 +90,6 @@ object TestConstants {
     <!-- ... más strings -->
 </resources>
 ```
-
-**Líneas modificadas:** 1-29
-
 ---
 
 #### 3. AlbumDetailScreenTest.kt
@@ -124,8 +121,6 @@ composeTestRule.onAllNodesWithText(LOADING_ALBUMS)
 composeTestRule.onNodeWithContentDescription(BUTTON_BACK)
 ```
 
-**Líneas modificadas:** 10, 28, 32, 43, 51, 61, 65, 74, 82, 95, 99, 108, 115, 120
-
 ---
 
 #### 4. AlbumListScreenTest.kt
@@ -153,8 +148,6 @@ import com.uniandes.vinylhub.ui.TestConstants.*
 composeTestRule.onNodeWithText(NAV_ALBUMS).performClick()
 composeTestRule.onNodeWithText(TITLE_CATALOG).assertIsDisplayed()
 ```
-
-**Líneas modificadas:** 10, 32, 39, 49, 56, 68, 78, 82, 101
 
 ---
 
@@ -191,8 +184,6 @@ wrapper.dataset.performerId = id;
 wrapper.dataset.performerName = name;
 wrapper.dataset.performerImage = img;
 ```
-
-**Líneas modificadas:** 155-158, 146-149
 
 **Nota:** El código que lee con `item.dataset.performerId` ya estaba correcto, solo se documentó.
 
@@ -233,11 +224,7 @@ wrapper.dataset.performerImage = img;
    tabindex="0" 
    onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); document.querySelector('#detalles-100').classList.toggle('show'); }">Ver detalles</a>
 ```
-
-**Líneas modificadas:** 92, 141, 175, 215
-
 **Nota:** Se aplicó el mismo fix a los 4 elementos `<a>` con IDs: detalles-100, detalles-101, detalles-102, detalles-103
-
 ---
 
 ## Segunda Iteración - Completada ✅
@@ -277,8 +264,6 @@ composeTestRule.onNodeWithContentDescription(BUTTON_BACK)
 composeTestRule.onNodeWithText(TITLE_ARTIST)
 ```
 
-**Líneas modificadas:** 10, 28, 32, 42, 49, 60, 64, 73, 80, 91, 95, 104, 111, 116
-
 ---
 
 #### 8. ArtistListScreenTest.kt
@@ -308,9 +293,6 @@ composeTestRule.onNodeWithText(NAV_ARTISTS).performClick()
 composeTestRule.onNodeWithText(TITLE_ARTISTS).assertIsDisplayed()
 composeTestRule.onAllNodesWithText(LOADING_ARTISTS)
 ```
-
-**Líneas modificadas:** 10, 32, 35, 39, 49, 54, 64
-
 ---
 
 #### 9. CollectorDetailScreenTest.kt
@@ -341,9 +323,6 @@ composeTestRule.onNodeWithText(NAV_COLLECTORS).performClick()
 composeTestRule.onAllNodesWithText(LOADING_COLLECTORS)
 composeTestRule.onNodeWithText(TITLE_PROFILE)
 ```
-
-**Líneas modificadas:** 10, 28, 32, 42, 49, 60, 64, 73, 80, 91, 95, 104, 111, 116
-
 ---
 
 #### 10. CollectorListScreenTest.kt
@@ -373,9 +352,6 @@ composeTestRule.onNodeWithText(NAV_COLLECTORS).performClick()
 composeTestRule.onNodeWithText(TITLE_COLLECTORS).assertIsDisplayed()
 composeTestRule.onAllNodesWithText(LOADING_COLLECTORS)
 ```
-
-**Líneas modificadas:** 10, 32, 35, 39, 49, 54, 64
-
 ---
 
 ### Pantallas Compose Actualizadas (6 archivos)
@@ -414,11 +390,7 @@ Button(onClick = onNavigateToArtists) {
     Text(context.getString(R.string.nav_artists))
 }
 ```
-
-**Líneas modificadas:** 12, 17, 26, 59, 66, 73
-
 ---
-
 #### 12. AlbumListScreen.kt
 
 **Archivo:** `android-app/app/src/main/kotlin/com/uniandes/vinylhub/presentation/ui/screens/AlbumListScreen.kt`
@@ -450,9 +422,6 @@ Text(text = context.getString(R.string.loading_albums), ...)
 Text(context.getString(R.string.content_desc_no_image))
 contentDescription = "${context.getString(R.string.content_desc_cover_prefix)} ${album.name}"
 ```
-
-**Líneas modificadas:** 45, 62, 80, 110, 143, 175, 182, 341, 483
-
 ---
 
 #### 13. AlbumDetailScreen.kt
@@ -495,8 +464,6 @@ TopAppBar(
 )
 ```
 
-**Líneas modificadas:** 40, 61, 86, 91, 158, 165, 380, 559, 564
-
 ---
 
 #### 14. ArtistListScreen.kt
@@ -528,9 +495,6 @@ Text(text = context.getString(R.string.title_artists), ...)
 Text(text = context.getString(R.string.loading_artists), ...)
 Text(context.getString(R.string.button_details), ...)
 ```
-
-**Líneas modificadas:** 27, 44, 54, 84, 195, 252
-
 ---
 
 #### 15. ArtistDetailScreen.kt
@@ -572,9 +536,6 @@ TopAppBar(
     }
 )
 ```
-
-**Líneas modificadas:** 39, 60, 85, 90, 468, 473
-
 ---
 
 #### 16. CollectorListScreen.kt
@@ -606,9 +567,6 @@ Text(text = context.getString(R.string.title_collectors), ...)
 Text(text = context.getString(R.string.loading_collectors), ...)
 Text(context.getString(R.string.button_details), ...)
 ```
-
-**Líneas modificadas:** 30, 47, 57, 87, 222, 282
-
 ---
 
 #### 17. CollectorDetailScreen.kt
@@ -650,9 +608,6 @@ TopAppBar(
     }
 )
 ```
-
-**Líneas modificadas:** 43, 67, 96, 101, 579, 584
-
 ---
 
 **Nota sobre Previews:** Los Previews de Compose no pueden usar `LocalContext.current` porque no están en un contexto real de composición. Por lo tanto, se usan strings hardcodeados en los Previews con comentarios indicando que es solo para preview.
@@ -789,5 +744,4 @@ Se aplicaron 3 categorías principales de fixes en **dos iteraciones**:
 - ✅ 2 archivos HTML mejorados
 - ✅ 1 archivo de backup creado
 
-Los cambios aplicados son seguros, no invasivos, y mejoran significativamente la mantenibilidad, internacionalización y accesibilidad del código. Todos los archivos objetivo han sido actualizados siguiendo los mismos patrones consistentes.
-
+Los cambios aplicados son enfocados a mejorar el almacenamiento y mejoran significativamente la mantenibilidad, internacionalización y accesibilidad del código. Todos los archivos objetivo han sido actualizados siguiendo los mismos patrones consistentes.
