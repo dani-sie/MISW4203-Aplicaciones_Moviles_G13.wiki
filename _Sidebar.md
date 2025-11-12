@@ -9,6 +9,7 @@
 ----------
 #### Documentación Fixes
 - [Consumo de Memoria](fixes-memoria)
+- [Micro-Optimizaciones (Sugerencias de Sonar)](MicroOptimizaciones)
 ----------
 #### Estrategia de pruebas
 - [Estrategía de pruebas](Estrategía-de-pruebas)
