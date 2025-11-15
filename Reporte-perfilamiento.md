@@ -68,7 +68,7 @@ Analizar el desempeño de la aplicación Vinilos Mobile durante la ejecución de
 
 **Screenshot 1: CPU durante navegación entre pantallas**
 
-<img width="1920" height="1200" alt="Screenshot from 2025-11-15 00-07-27" src="https://github.com/user-attachments/assets/7f32fcb8-589f-48c4-90ba-c81321a8f80e" />
+<img width="820" height="436" alt="Screenshot from 2025-11-15 00-07-27" src="https://github.com/user-attachments/assets/7f32fcb8-589f-48c4-90ba-c81321a8f80e" />
 
 *Figura 1: Actividad de CPU durante ~57 segundos de uso de la aplicación. Se observan múltiples threads activos (58 threads) con picos de actividad durante la carga de datos y navegación entre pantallas.*
 
@@ -95,7 +95,7 @@ Analizar el desempeño de la aplicación Vinilos Mobile durante la ejecución de
 
 
 **Screenshot 1: Memory Profiling - Native Allocations**
-<img width="1920" height="1200" alt="Screenshot from 2025-11-15 00-12-24" src="https://github.com/user-attachments/assets/5554cf7f-fb8d-4cfa-891a-a8220250d4c9" />
+<img width="820" height="436" alt="Screenshot from 2025-11-15 00-12-24" src="https://github.com/user-attachments/assets/5554cf7f-fb8d-4cfa-891a-a8220250d4c9" />
 
 
 *Figura 2: Análisis de memoria mostrando allocations y deallocations. Se observa gestión eficiente de memoria con múltiples allocations de tamaños variables (desde 20 KB hasta 975 KB).*
@@ -123,7 +123,7 @@ Analizar el desempeño de la aplicación Vinilos Mobile durante la ejecución de
 
 
 **Screenshot 1: System Activities - Display & Lifecycle**
-<img width="1920" height="1200" alt="Screenshot from 2025-11-15 00-15-15" src="https://github.com/user-attachments/assets/e9d16bfa-7303-4d09-bfe1-211a9fecc396" />
+<img width="820" height="436" alt="Screenshot from 2025-11-15 00-15-15" src="https://github.com/user-attachments/assets/e9d16bfa-7303-4d09-bfe1-211a9fecc396" />
 
 
 *Figura 3: Actividades del sistema mostrando frames renderizados y eventos de lifecycle durante ~32 segundos de uso. Se observa renderizado fluido sin frames perdidos significativos.*
