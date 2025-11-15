@@ -10,6 +10,7 @@
 #### Documentación Fixes
 - [Consumo de Memoria](fixes-memoria)
 - [Micro-Optimizaciones (Sugerencias de Sonar)](MicroOptimizaciones)
+- [Buenas prácticas ANR](Buenas-práctica-anr)
 ----------
 #### Estrategia de pruebas
 - [Estrategía de pruebas 1](Estrategía-de-pruebas)
