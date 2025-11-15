@@ -12,8 +12,9 @@
 - [Micro-Optimizaciones (Sugerencias de Sonar)](MicroOptimizaciones)
 ----------
 #### Estrategia de pruebas
-- [Estrategía de pruebas](Estrategía-de-pruebas)
-- [Resultados pruebas 1](Resultados-Iteración-1)
+- [Estrategía de pruebas 1](Estrategía-de-pruebas)
+  - [Resultados pruebas 1](Resultados-Iteración-1)
+- [Estrategía de pruebas 2](Estrategia-de-pruebas-‐-iteración-2)
 ----------
 #### Actas
 - [Semana 1](Inception)
