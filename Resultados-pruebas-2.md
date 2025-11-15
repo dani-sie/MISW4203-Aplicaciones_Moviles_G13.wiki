@@ -39,6 +39,10 @@ BUILD SUCCESSFUL in 2m 9s
 ➜  android-app git:(main) ✗ 
 
 ```
+
+[Screencast from 2025-11-15 00-00-32.webm](https://github.com/user-attachments/assets/6087b8f1-258f-4fab-bd24-f5e9ff903c58)
+
+
 ---
 
 ## ✅ Tests Exitosos (17/17)
