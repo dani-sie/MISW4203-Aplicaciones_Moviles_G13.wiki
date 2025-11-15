@@ -15,6 +15,7 @@
 - [Estrategía de pruebas 1](Estrategía-de-pruebas)
   - [Resultados pruebas 1](Resultados-Iteración-1)
 - [Estrategía de pruebas 2](Estrategia-de-pruebas-‐-iteración-2)
+  - [Resultados pruebas 2](Resultados-pruebas-2)
 ----------
 #### Actas
 - [Semana 1](Inception)
