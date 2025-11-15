@@ -11,6 +11,7 @@
 - [Consumo de Memoria](fixes-memoria)
 - [Micro-Optimizaciones (Sugerencias de Sonar)](MicroOptimizaciones)
 - [Buenas prácticas ANR](Buenas-práctica-anr)
+- [Reporte perfilamiento](Reporte-perfilamiento)
 ----------
 #### Estrategia de pruebas
 - [Estrategía de pruebas 1](Estrategía-de-pruebas)
