@@ -167,6 +167,6 @@ No se encontraron:
 
 ## Conclusión
 
-Se aplicaron 2 fixes de memoria de severidad media-alta que previenen la creación de múltiples instancias innecesarias de objetos pesados (`OkHttpClient`, `Retrofit`, `ImageLoader`). Estos cambios mejoran el uso de memoria y previenen potenciales memory leaks.
+Se aplicaron 2 fixes de memoria de severidad media-alta que previenen la creación de múltiples instancias innecesarias de objetos pesados (`OkHttpClient`, `Retrofit`, `ImageLoader`). Estos cambios mejoran el uso de memoria y previenen potenciales desbordamientos de memoria, creación y uso innecesario de nuevas instancias en la memoria principal.
 
 ---
