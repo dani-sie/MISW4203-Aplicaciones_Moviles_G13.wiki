@@ -1,8 +1,8 @@
 # Retrospectiva - Sprint 3
 
-**Fecha:** 28 de Diciembre 2025
-**Sprint:** (Iteración 3 - Semanas 7-8)
-**Equipo:** Grupo 13
+- **Fecha:** 28 de Diciembre 2025
+- **Sprint:** (Iteración 3 - Semanas 7-8)
+- **Equipo:** Grupo 13
 
 ---
 
