@@ -4,8 +4,8 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Total de Tests** | 17 |
-| **✅ Exitosos** | 17 (100%) |
+| **Total de Tests** | 27 |
+| **✅ Exitosos** | 27 (100%) |
 | **❌ Fallidos** | 0 (0%) |
 | **⏱️ Tiempo** | 2m 9s |
 | **📱 Dispositivo** | Android 16 (API 36) |
