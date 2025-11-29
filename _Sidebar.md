@@ -26,6 +26,9 @@
 - [Semana 4](Acta-de-reunión-semana-4)
 - [Semana 5](Acta-Semana-5)
 - [Semana 6](Acta-Semana-6)  
+- [Semana 7](Acta-Semana-7)
+- [Semana 9](Acta-Semana-8)
+
 ----------
 #### Retrospectiva
 - [Iteración 1](Retrospectiva-Iteración-1)
