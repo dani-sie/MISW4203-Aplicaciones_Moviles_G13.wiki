@@ -27,7 +27,7 @@
 - [Semana 5](Acta-Semana-5)
 - [Semana 6](Acta-Semana-6)  
 - [Semana 7](Acta-Semana-7)
-- [Semana 9](Acta-Semana-8)
+- [Semana 8](Acta-Semana-8)
 
 ----------
 #### Retrospectiva
