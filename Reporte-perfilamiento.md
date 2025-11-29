@@ -1,8 +1,8 @@
-# 📊 Reporte de Perfilamiento - Iteración 2
+# 📊 Reporte de Perfilamiento - Final
 
 > **Proyecto**: Vinilos Mobile - Grupo 13  
-> **Sprint**: 2  
-> **Fecha**: Noviembre 2025  
+> **Sprint**: 1, 2 y 3
+> **Fecha**: 28 Noviembre 2025  
 > **Dispositivo**: Medium Phone API 36 (Android 16)
 
 ---
