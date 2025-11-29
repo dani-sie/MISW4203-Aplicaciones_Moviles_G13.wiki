@@ -32,7 +32,9 @@
 ----------
 #### Retrospectiva
 - [Iteración 1](Retrospectiva-Iteración-1)
-- [Iteración 2](Retrospectiva-Iteración-2)  
+- [Iteración 2](Retrospectiva-Iteración-2)
+- [Iteración 3](Retrospectiva-Iteración-3)
+
 ----------
 #### Sprint(s)
 - [Sprint 1](Sprint-1)  
